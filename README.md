@@ -1,26 +1,35 @@
-# Awesome-Embedded-Mobile-Database
+![Awesome Embedded Mobile Database Banner](assets/banner.svg)
 
-## Top Embedded Mobile Database Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Embedded-Mobile-Database/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Offline-First Storage, Local-First Sync & Self-Hosted Mobile Database Engines*  
-**Last updated: March 2026**
+# 📱 Awesome Embedded Mobile Database
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Embedded Mobile Database**. These tools provide on-device data storage for mobile applications—covering everything from SQLite and its networked successors to document stores, object databases, and peer-to-peer sync engines that keep apps working without a connection.
+**Curated List of SaaS Platforms & Open-Source GitHub Projects for Offline-First Storage, Local-First Sync, and Self-Hosted Mobile Database Engines**  
+*Last updated: December 2026*
 
-**Examples** include SQLite, Realm, ObjectBox, Couchbase Lite, WatermelonDB, RxDB, PowerSync, Ditto, and Nitrite (the category leaders).
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Embedded Mobile Databases** across **iOS, Android, React Native, Flutter, and Edge** environments. These tools provide on-device data storage—covering SQLite and its networked successors, document stores, object databases, and peer-to-peer sync engines that keep mobile apps fast and reliable offline.
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted mobile databases, open-source sync engines, and community-driven local storage—ideal for mobile developers seeking data sovereignty, avoiding per-device or per-connection SaaS fees, and maintaining full control over their on-device data layer. The open-source landscape is genuinely functional: **RxDB** offers an Apache-2.0 core with pluggable storage and a replication protocol , **WatermelonDB** provides a React Native-focused SQLite-backed database with lazy loading , and **ObjectBox** delivers a fast, lightweight mobile-first database with an open-source core .
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📊 Sector Overview & Market Dynamics
 
-## SaaS/Hosted Platforms
+The global **Embedded Database Management Systems (DBMS)** market is estimated at **$5.97 billion to $6.9 billion** (2025–2026), propelled by rapid growth in edge computing, offline-first mobile apps, and on-device AI/vector workloads. While **SQLite** holds a platform-default monopoly in raw deployment volume on iOS and Android, the broader commercial and sync-enabled mobile database sector is **highly fragmented**, with no single winner-take-all vendor dominating cloud-to-edge synchronization, peer-to-peer mesh, and cross-platform reactive storage.
+
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -28,52 +37,67 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[Ditto](https://ditto.live/)** | **Peer-to-peer sync platform with mesh networking.** Native SDKs sync over Bluetooth LE, P2P Wi-Fi, and LAN with no server or internet required. *Caveat: closed-source sync engine.* | **Pro Tier:** Contact Sales (custom pricing; includes 1,000 concurrent cloud connections, 50 GB storage, 250 GB data transfer, 99% SLA). | **Free Tier (Free Forever):** 10 concurrent cloud device connections, 2 GB storage, 5 GB data transfer, no SLA. | $462M post-money valuation (Series B, est. ~$25M–$27M ARR) |
 | **[PowerSync](https://www.powersync.com/)** | **Managed sync layer for offline-first mobile apps.** Sits on top of SQLite (often with SQLCipher) for delta-based sync with Supabase or PostgreSQL. | **Pro Plan:** Starts at $49/mo (includes 30 GB synced/mo, 10 GB hosted, 1,000 peak concurrent clients, 2 service instances; overages $1/GB). | **Free Tier (Free Forever):** 2 GB synced/mo, 500 MB hosted, 50 peak concurrent clients, 2 instances (paused after 1 week of inactivity). | Early-stage private startup (originating from JourneyApps; valuation/ARR undisclosed) |
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
-- **[RxDB](https://github.com/pubkey/rxdb)**  
-  **The most complete open-source local-first JavaScript database with a replication protocol.** **Apache 2.0 core** with optional premium plugins—no field-of-use restriction . **Runs in React Native, Expo, Capacitor, Ionic, browsers, Node.js, and Electron** . **Stores JSON documents in a storage you pick per platform**—on mobile, SQLite or Expo file system . **Replication protocol syncs with whatever backend you already run**: HTTP, GraphQL, WebSocket, CouchDB, Firestore, or custom transport . **Offline-first**: all reads and writes go to the local database; the app works without a connection . **Trade-offs**: **the SQLite trial storage in the core is for evaluation**—production storages for React Native and Capacitor are part of paid Premium Plugins . **Not ideal for heavy relational queries**—use SQLite directly for joins over many tables . **Best for JavaScript/TypeScript teams** wanting a local-first database with a flexible replication layer and no per-device metering.
+*Sorted by GitHub star count (descending).*
 
-- **[WatermelonDB](https://github.com/Nozbe/WatermelonDB)**  
-  **The most React Native-focused open-source database with lazy loading.** **Built on SQLite**, designed for React Native apps . **Lazy loading** keeps memory usage flat—records load on demand as the UI needs them, not entire collections into memory . **Sync is client-side only**—WatermelonDB provides the client protocol, but **you must bring your own backend** . **Trade-off**: **not a sync framework**—SQLite gives you a database, not change tracking or conflict resolution; you build those yourself or pair with PowerSync . **Best for React Native teams** wanting a fast, SQLite-backed local database with lazy loading and a sync-ready client protocol.
+- **[RxDB](https://github.com/pubkey/rxdb)** [![GitHub stars](https://img.shields.io/github/stars/pubkey/rxdb?style=social&color=white)](https://github.com/pubkey/rxdb/stargazers)  
+  **Local-first JavaScript database with a flexible replication protocol.** Apache 2.0 core with optional premium plugins. Runs in React Native, Expo, Capacitor, Ionic, browsers, Node.js, and Electron, syncing with HTTP, GraphQL, WebSocket, CouchDB, or Firestore.
 
-- **[ObjectBox](https://github.com/objectbox/objectbox-java)**  
-  **The fastest open-source mobile-first object database.** **Open-source core**—fast, lightweight, and designed specifically for mobile and IoT . **Object-oriented data model** with no SQL, no ORM overhead, and no server . **Trade-off**: **not a general-purpose database**—it excels at object storage and retrieval but lacks the relational query flexibility of SQLite . **Best for mobile apps** needing high-performance object persistence with minimal footprint.
+- **[PouchDB](https://github.com/pouchdb/pouchdb)** [![GitHub stars](https://img.shields.io/github/stars/pouchdb/pouchdb?style=social&color=white)](https://github.com/pouchdb/pouchdb/stargazers)  
+  **Open-source JavaScript database inspired by Apache CouchDB.** Stores data locally while offline and automatically syncs with CouchDB and compatible servers when online, supporting mobile webviews, Capacitor, and React Native.
 
-- **[Couchbase Lite](https://github.com/couchbase/couchbase-lite-ios)**  
-  **Embedded NoSQL document database with sync to Couchbase Server.** **Partly proprietary, partly open-source**—Couchbase Lite is **BSL 1.1** . **JSON document storage** with **database encryption via SQLCipher (256-bit AES)** . **Central data sync and P2P data sync** supported . **Unofficial Flutter plugin** for Couchbase Lite Community Edition . **Trade-off**: **not fully open-source**—BSL 1.1 has usage restrictions; review before commercial deployment . **Best for teams already on Couchbase Server** wanting embedded mobile sync with enterprise backing.
+- **[Turso / libSQL](https://github.com/tursodatabase/libsql)** [![GitHub stars](https://img.shields.io/github/stars/tursodatabase/libsql?style=social&color=white)](https://github.com/tursodatabase/libsql/stargazers)  
+  **Open-source fork of SQLite (MIT) adding server mode, HTTP replication, and embedded replicas.** Local SQLite files sync from a remote primary—reads hit local disk while writes go to the remote primary.
 
-- **[Realm (Open Core)](https://github.com/realm/realm-core)**  
-  **The object database that pioneered mobile-first storage.** **Partially open-source**—core is free/open-source, but **MongoDB deprecated Atlas Device Sync in September 2025** and removed Device Sync on September 30, 2025 . **Still available as an on-device database** for iOS, Android, React Native, and Flutter, but **sync is no longer provided** . **Trade-off**: **not recommended for new projects needing sync**—the sync layer is gone; existing apps must migrate to alternatives . **Best for legacy Realm deployments** that don't require cloud sync.
+- **[WatermelonDB](https://github.com/Nozbe/WatermelonDB)** [![GitHub stars](https://img.shields.io/github/stars/Nozbe/WatermelonDB?style=social&color=white)](https://github.com/Nozbe/WatermelonDB/stargazers)  
+  **React Native-focused database built on SQLite with lazy loading.** Keeps memory usage flat by loading records on demand and provides a client-side sync protocol (bring your own backend or pair with PowerSync).
 
-- **[Nitro (NOsql Object) Database](https://github.com/nitrite/nitrite-java)**  
-  **The most feature-complete open-source embedded document store for JVM and mobile.** **Apache 2.0 licensed**, Java/Kotlin with Rust and Flutter/Dart ports . **Embedded, serverless**—runs in-memory or file-based persistent store . **Document-oriented with schemaless collections** and object repositories . **Extensible storage engines**: **MVStore** (default) and **RocksDB** . **Indexing and full-text search**, simple query API, **transaction support**, schema migration, and **encryption support** . **Android compatibility (API Level 26)** . **Best for JVM/Android teams** wanting a document store with transactions, indexing, and encryption—not a sync engine, but a complete embedded database.
+- **[SQLite](https://github.com/sqlite/sqlite)** [![GitHub stars](https://img.shields.io/github/stars/sqlite/sqlite?style=social&color=white)](https://github.com/sqlite/sqlite/stargazers)  
+  **The most widely deployed embedded mobile database (Public Domain).** Included natively on iOS and Android. Relational, file-based, single-writer with WAL mode for concurrent readers.
 
-### Additional Strong Open-Source Options
+- **[LiteFS](https://github.com/superfly/litefs)** [![GitHub stars](https://img.shields.io/github/stars/superfly/litefs?style=social&color=white)](https://github.com/superfly/litefs/stargazers)  
+  **FUSE-based filesystem replication for SQLite (Apache 2.0).** Keeps the SQLite database file local to the app for fast reads with write forwarding support.
 
-- **SQLite** (Public Domain) — **The most widely deployed embedded mobile database**—included with iOS and Android since the beginning . **Relational, file-based, single-writer with WAL mode for concurrent readers** . **No built-in replication**—sync requires add-ons like Turso/libSQL, LiteFS, or PowerSync . **Best for apps needing full SQL control** with zero dependencies; pair with a sync layer for offline-first.
-- **Turso/libSQL** (MIT) — **Open-source fork of SQLite adding server mode, HTTP replication, and embedded replicas**—local SQLite files that sync from a remote primary . **Reads hit local disk; writes go to remote primary then sync back** . **Trade-off**: **embedded replica sync latency**—writes may lag until the next sync interval or explicit `sync()` call . **Best for edge apps needing SQLite compatibility with network replication**.
-- **LiteFS** (Apache 2.0) — **FUSE-based filesystem replication for SQLite**—the database file is literally on the same machine as the app; reads are local disk reads . **Write forwarding** supported; **free and open source**—you pay Fly.io for compute . **Trade-off**: **requires running on Fly.io** for tightest integration . **Best for read-heavy apps already on Fly.io**.
-- **dart_lmdb2** (MIT) — **Dart wrapper for LMDB**—ultra-compact native library (<150KB), zero-copy reads via memory mapping, ACID compliance, copy-on-write crash resistance . **Not a general-purpose database**—no efficient value queries, no time-series/streaming . **Best for Dart/Flutter apps needing fast key-value storage** with minimal footprint and battery efficiency .
-- **Nitrite Flutter** (Apache 2.0) — **Flutter/Dart port of Nitrite**—embedded document store with the same features as the Java version . **Best for Flutter teams** wanting a document database alternative to SQLite with indexing and encryption.
+- **[ObjectBox](https://github.com/objectbox/objectbox-java)** [![GitHub stars](https://img.shields.io/github/stars/objectbox/objectbox-java?style=social&color=white)](https://github.com/objectbox/objectbox-java/stargazers)  
+  **High-performance mobile-first object database.** Open-source core designed for mobile and IoT with an object-oriented data model, zero SQL/ORM overhead, and minimal footprint.
 
-**Frameworks for building custom systems**: Choose **RxDB** for JavaScript/TypeScript with flexible backend sync , **WatermelonDB + PowerSync** for React Native offline-first with delta sync , or **SQLite + Turso/libSQL** for SQL-native apps needing embedded replicas . For serverless mesh sync, **Ditto** provides Bluetooth/WiFi P2P—but with a closed-source engine .
+- **[Isar](https://github.com/isar/isar)** [![GitHub stars](https://img.shields.io/github/stars/isar/isar?style=social&color=white)](https://github.com/isar/isar/stargazers)  
+  **Super-fast cross-platform NoSQL database for Flutter.** Built in Rust with asynchronous/synchronous APIs, full-text search, composite indexes, and ACID transactions.
 
-## How to Contribute
+- **[Drift](https://github.com/simolus3/drift)** [![GitHub stars](https://img.shields.io/github/stars/simolus3/drift?style=social&color=white)](https://github.com/simolus3/drift/stargazers)  
+  **Reactive persistence library for Flutter and Dart built on SQLite.** Provides type-safe SQL queries, schema migrations, and reactive streams.
+
+- **[Couchbase Lite](https://github.com/couchbase/couchbase-lite-ios)** [![GitHub stars](https://img.shields.io/github/stars/couchbase/couchbase-lite-ios?style=social&color=white)](https://github.com/couchbase/couchbase-lite-ios/stargazers)  
+  **Embedded NoSQL document database (BSL 1.1) with sync to Couchbase Server.** Supports JSON document storage, 256-bit AES encryption via SQLCipher, and central or P2P sync.
+
+- **[Realm (Open Core)](https://github.com/realm/realm-core)** [![GitHub stars](https://img.shields.io/github/stars/realm/realm-core?style=social&color=white)](https://github.com/realm/realm-core/stargazers)  
+  **Mobile-first object database core.** Available as an on-device database for iOS, Android, React Native, and Flutter. *(Note: MongoDB deprecated and removed Atlas Device Sync in September 2025.)*
+
+- **[Nitrite (NOsql Object) Database](https://github.com/nitrite/nitrite-java)** [![GitHub stars](https://img.shields.io/github/stars/nitrite/nitrite-java?style=social&color=white)](https://github.com/nitrite/nitrite-java/stargazers)  
+  **Embedded document store for JVM, Android, Rust, and Flutter (Apache 2.0).** Supports MVStore and RocksDB storage engines, full-text search, transactions, and encryption.
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+4. Submit a PR with a short explanation.
 
-Star the repo if you find it useful!
-
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Embedded mobile databases store sensitive user data on-device; enforce encryption at rest (SQLCipher, ObjectBox encryption, Nitrite encryption) and validate sync layer security before transmitting data to backends.
-- **Mobile database choice depends on whether you need local-only storage, managed cloud sync, or custom backend replication.** **SQLite is the universal foundation**—included with iOS and Android, but **no built-in replication** . **Realm's sync layer was removed in September 2025**—do not start new projects relying on Atlas Device Sync . **Ditto's engine is closed source**—for a database holding user data on devices, that means merge semantics and failure behavior are only observable from outside . **RxDB's core is Apache 2.0**, but **production SQLite storage for React Native is a paid Premium Plugin**—the free trial storage is for evaluation . **Couchbase Lite is BSL 1.1**, not fully open source—review usage restrictions . **Validate whether you need a managed sync service (PowerSync, Firestore), a self-hosted replication protocol (RxDB), or a local-only database (SQLite, ObjectBox, Nitrite)** before committing.
+- **Realm's sync layer was removed in September 2025** — do not start new projects relying on Atlas Device Sync.
 
----
+## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Embedded-Mobile-Database&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Embedded-Mobile-Database&type=date&legend=top-left)
 
-**Made for mobile developers, platform engineers, and organizations building offline-first applications.**  
-Let's make embedded mobile databases more open, sync-ready, and privacy-preserving.
+## 💖 Support
+
+Thank you for exploring **Awesome Embedded Mobile Database**! If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new entries
+- 📢 **Share** it with your mobile engineering team
+
+☕ **[Buy me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007)**

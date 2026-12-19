@@ -1,6 +1,6 @@
 # Awesome-Embedded-Mobile-Database
 
-# Top Embedded Mobile Database Ecosystem
+## Top Embedded Mobile Database Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Offline-First Storage, Local-First Sync & Self-Hosted Mobile Database Engines*  

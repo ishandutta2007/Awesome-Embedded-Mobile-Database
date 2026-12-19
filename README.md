@@ -22,14 +22,11 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[PowerSync](https://www.powersync.com/)**  
-  **Managed sync layer for offline-first mobile apps.** Sits on top of SQLite (often with SQLCipher encryption) to provide delta-based synchronization between on-device databases and a backend like Supabase or self-hosted PostgreSQL . Handles conflict resolution (typically last-write-wins) and only syncs changed records, not the entire database . Positioned for teams wanting offline-first architecture without building custom sync infrastructure .
-
-- **[Ditto](https://ditto.live/)**  
-  **Peer-to-peer sync platform with mesh networking.** Native SDKs let devices discover each other and sync over **Bluetooth LE, peer-to-peer WiFi, and LAN** with no server and no internet in between—works in planes, stores, or vehicles with no infrastructure . **Pricing**: Free tier includes **10 cloud device connections, 2 GB storage, and 5 GB data transfer** with no SLA; Pro adds 1,000 connections and 50 GB storage with overage charges per additional connections/storage/transfer . **Critical caveat**: **the sync engine is closed source**—SDKs ship as compiled packages, so storage format, merge semantics, and failure behavior are only observable from the outside . Best for fleets of native mobile devices needing serverless mesh sync in infrastructure-free environments.
-
-- **[Firebase Firestore (Offline Persistence)](https://firebase.google.com/docs/firestore)**  
-  **Managed NoSQL database with built-in offline persistence.** **Offline persistence is enabled by default on Android and Apple platforms** and can be enabled on the web . Reads and writes work while offline and automatically sync when connectivity returns—no custom offline queue required . **Realtime sync** via document/query listeners that rebuild UI on data changes . Positioned for Flutter and mobile apps needing scalable cloud NoSQL with offline caching out of the box .
+| Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Firebase Firestore (Offline Persistence)](https://firebase.google.com/docs/firestore)** | **Managed NoSQL database with built-in offline persistence.** Enabled by default on Android and Apple platforms (and opt-in on web). Reads and writes work offline and sync automatically with realtime listeners. | **Blaze (Pay-as-you-go):** $0 fixed fee + ~$0.18/GB/mo storage, ~$0.06 per 100k reads, ~$0.18 per 100k writes/deletes (single-region US). | **Spark Plan (Free Forever):** 1 GiB stored data, 50,000 reads/day, 20,000 writes/day, 20,000 deletes/day, 10 GiB/mo egress. | ~$3.2T–$3.45T market cap (Alphabet / Google; $402.84B FY2025 revenue) |
+| **[Ditto](https://ditto.live/)** | **Peer-to-peer sync platform with mesh networking.** Native SDKs sync over Bluetooth LE, P2P Wi-Fi, and LAN with no server or internet required. *Caveat: closed-source sync engine.* | **Pro Tier:** Contact Sales (custom pricing; includes 1,000 concurrent cloud connections, 50 GB storage, 250 GB data transfer, 99% SLA). | **Free Tier (Free Forever):** 10 concurrent cloud device connections, 2 GB storage, 5 GB data transfer, no SLA. | $462M post-money valuation (Series B, est. ~$25M–$27M ARR) |
+| **[PowerSync](https://www.powersync.com/)** | **Managed sync layer for offline-first mobile apps.** Sits on top of SQLite (often with SQLCipher) for delta-based sync with Supabase or PostgreSQL. | **Pro Plan:** Starts at $49/mo (includes 30 GB synced/mo, 10 GB hosted, 1,000 peak concurrent clients, 2 service instances; overages $1/GB). | **Free Tier (Free Forever):** 2 GB synced/mo, 500 MB hosted, 50 peak concurrent clients, 2 instances (paused after 1 week of inactivity). | Early-stage private startup (originating from JourneyApps; valuation/ARR undisclosed) |
 
 ## Open-Source GitHub Projects
 

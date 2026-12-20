@@ -39,42 +39,42 @@ The global **Embedded Database Management Systems (DBMS)** market is estimated a
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[RxDB](https://github.com/pubkey/rxdb)** [![GitHub stars](https://img.shields.io/github/stars/pubkey/rxdb?style=social&color=white)](https://github.com/pubkey/rxdb/stargazers)  
+- **[RxDB](https://github.com/pubkey/rxdb)** [![GitHub_Stars](https://img.shields.io/github/stars/pubkey/rxdb?style=social&color=white)](https://github.com/pubkey/rxdb/stargazers)  
   **Local-first JavaScript database with a flexible replication protocol.** Apache 2.0 core with optional premium plugins. Runs in React Native, Expo, Capacitor, Ionic, browsers, Node.js, and Electron, syncing with HTTP, GraphQL, WebSocket, CouchDB, or Firestore.
 
-- **[PouchDB](https://github.com/pouchdb/pouchdb)** [![GitHub stars](https://img.shields.io/github/stars/pouchdb/pouchdb?style=social&color=white)](https://github.com/pouchdb/pouchdb/stargazers)  
+- **[PouchDB](https://github.com/pouchdb/pouchdb)** [![GitHub_Stars](https://img.shields.io/github/stars/pouchdb/pouchdb?style=social&color=white)](https://github.com/pouchdb/pouchdb/stargazers)  
   **Open-source JavaScript database inspired by Apache CouchDB.** Stores data locally while offline and automatically syncs with CouchDB and compatible servers when online, supporting mobile webviews, Capacitor, and React Native.
 
-- **[Turso / libSQL](https://github.com/tursodatabase/libsql)** [![GitHub stars](https://img.shields.io/github/stars/tursodatabase/libsql?style=social&color=white)](https://github.com/tursodatabase/libsql/stargazers)  
+- **[Turso / libSQL](https://github.com/tursodatabase/libsql)** [![GitHub_Stars](https://img.shields.io/github/stars/tursodatabase/libsql?style=social&color=white)](https://github.com/tursodatabase/libsql/stargazers)  
   **Open-source fork of SQLite (MIT) adding server mode, HTTP replication, and embedded replicas.** Local SQLite files sync from a remote primary—reads hit local disk while writes go to the remote primary.
 
-- **[WatermelonDB](https://github.com/Nozbe/WatermelonDB)** [![GitHub stars](https://img.shields.io/github/stars/Nozbe/WatermelonDB?style=social&color=white)](https://github.com/Nozbe/WatermelonDB/stargazers)  
+- **[WatermelonDB](https://github.com/Nozbe/WatermelonDB)** [![GitHub_Stars](https://img.shields.io/github/stars/Nozbe/WatermelonDB?style=social&color=white)](https://github.com/Nozbe/WatermelonDB/stargazers)  
   **React Native-focused database built on SQLite with lazy loading.** Keeps memory usage flat by loading records on demand and provides a client-side sync protocol (bring your own backend or pair with PowerSync).
 
-- **[SQLite](https://github.com/sqlite/sqlite)** [![GitHub stars](https://img.shields.io/github/stars/sqlite/sqlite?style=social&color=white)](https://github.com/sqlite/sqlite/stargazers)  
+- **[SQLite](https://github.com/sqlite/sqlite)** [![GitHub_Stars](https://img.shields.io/github/stars/sqlite/sqlite?style=social&color=white)](https://github.com/sqlite/sqlite/stargazers)  
   **The most widely deployed embedded mobile database (Public Domain).** Included natively on iOS and Android. Relational, file-based, single-writer with WAL mode for concurrent readers.
 
-- **[LiteFS](https://github.com/superfly/litefs)** [![GitHub stars](https://img.shields.io/github/stars/superfly/litefs?style=social&color=white)](https://github.com/superfly/litefs/stargazers)  
+- **[LiteFS](https://github.com/superfly/litefs)** [![GitHub_Stars](https://img.shields.io/github/stars/superfly/litefs?style=social&color=white)](https://github.com/superfly/litefs/stargazers)  
   **FUSE-based filesystem replication for SQLite (Apache 2.0).** Keeps the SQLite database file local to the app for fast reads with write forwarding support.
 
-- **[ObjectBox](https://github.com/objectbox/objectbox-java)** [![GitHub stars](https://img.shields.io/github/stars/objectbox/objectbox-java?style=social&color=white)](https://github.com/objectbox/objectbox-java/stargazers)  
+- **[ObjectBox](https://github.com/objectbox/objectbox-java)** [![GitHub_Stars](https://img.shields.io/github/stars/objectbox/objectbox-java?style=social&color=white)](https://github.com/objectbox/objectbox-java/stargazers)  
   **High-performance mobile-first object database.** Open-source core designed for mobile and IoT with an object-oriented data model, zero SQL/ORM overhead, and minimal footprint.
 
-- **[Isar](https://github.com/isar/isar)** [![GitHub stars](https://img.shields.io/github/stars/isar/isar?style=social&color=white)](https://github.com/isar/isar/stargazers)  
+- **[Isar](https://github.com/isar/isar)** [![GitHub_Stars](https://img.shields.io/github/stars/isar/isar?style=social&color=white)](https://github.com/isar/isar/stargazers)  
   **Super-fast cross-platform NoSQL database for Flutter.** Built in Rust with asynchronous/synchronous APIs, full-text search, composite indexes, and ACID transactions.
 
-- **[Drift](https://github.com/simolus3/drift)** [![GitHub stars](https://img.shields.io/github/stars/simolus3/drift?style=social&color=white)](https://github.com/simolus3/drift/stargazers)  
+- **[Drift](https://github.com/simolus3/drift)** [![GitHub_Stars](https://img.shields.io/github/stars/simolus3/drift?style=social&color=white)](https://github.com/simolus3/drift/stargazers)  
   **Reactive persistence library for Flutter and Dart built on SQLite.** Provides type-safe SQL queries, schema migrations, and reactive streams.
 
-- **[Couchbase Lite](https://github.com/couchbase/couchbase-lite-ios)** [![GitHub stars](https://img.shields.io/github/stars/couchbase/couchbase-lite-ios?style=social&color=white)](https://github.com/couchbase/couchbase-lite-ios/stargazers)  
+- **[Couchbase Lite](https://github.com/couchbase/couchbase-lite-ios)** [![GitHub_Stars](https://img.shields.io/github/stars/couchbase/couchbase-lite-ios?style=social&color=white)](https://github.com/couchbase/couchbase-lite-ios/stargazers)  
   **Embedded NoSQL document database (BSL 1.1) with sync to Couchbase Server.** Supports JSON document storage, 256-bit AES encryption via SQLCipher, and central or P2P sync.
 
-- **[Realm (Open Core)](https://github.com/realm/realm-core)** [![GitHub stars](https://img.shields.io/github/stars/realm/realm-core?style=social&color=white)](https://github.com/realm/realm-core/stargazers)  
+- **[Realm (Open Core)](https://github.com/realm/realm-core)** [![GitHub_Stars](https://img.shields.io/github/stars/realm/realm-core?style=social&color=white)](https://github.com/realm/realm-core/stargazers)  
   **Mobile-first object database core.** Available as an on-device database for iOS, Android, React Native, and Flutter. *(Note: MongoDB deprecated and removed Atlas Device Sync in September 2025.)*
 
-- **[Nitrite (NOsql Object) Database](https://github.com/nitrite/nitrite-java)** [![GitHub stars](https://img.shields.io/github/stars/nitrite/nitrite-java?style=social&color=white)](https://github.com/nitrite/nitrite-java/stargazers)  
+- **[Nitrite (NOsql Object) Database](https://github.com/nitrite/nitrite-java)** [![GitHub_Stars](https://img.shields.io/github/stars/nitrite/nitrite-java?style=social&color=white)](https://github.com/nitrite/nitrite-java/stargazers)  
   **Embedded document store for JVM, Android, Rust, and Flutter (Apache 2.0).** Supports MVStore and RocksDB storage engines, full-text search, transactions, and encryption.
 
 ## 🤝 How to Contribute
